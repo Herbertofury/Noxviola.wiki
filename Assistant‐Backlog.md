@@ -10,6 +10,12 @@ Noxviola is now the custom browser project. This single page preserves the assis
 - This is a lossless consolidation of the six published source documents listed below, not an exhaustive audit of every conversation, attachment, other wiki page or pending branch. Dated sections retain their historical meaning. Newer verified status takes precedence without turning old failures into achievements.
 
 
+## Athena packaging and active JetSet continuation: verified follow-up
+
+- [Athena PR #233](https://github.com/Herbertofury/Athena/pull/233) merged as `083af8640c5bf8abff486b523b6cfa66af3f666f`. Exact post-merge [native Windows/Linux](https://github.com/Herbertofury/Athena/actions/runs/43732500400), [learning](https://github.com/Herbertofury/Athena/actions/runs/43732500432) and [Pages](https://github.com/Herbertofury/Athena/actions/runs/43732500418) workflows independently verified completed successfully. This is explicit dual-database portable source tooling: optional selected engine plus SHA, separate native database/journal and owned Windows engine process, not an installer or owner-device acceptance. The source change preserves #231 path checks and #226 WAL rejection; held #229 is separate and remains held. Hosted browser/process-lifecycle tests do not establish universal no-orphan behavior, private migration, all-provider support or source-retirement readiness.
+- [ ] Verify the portable workflow on the intended owner device with selected engine identity, both databases, stop/restart/recovery and existing acceptance gates; no private data publication, automatic migration or broader completion inference.
+- JetSetCraft #62 follow-up: the earlier `7b18fdae` [core run](https://github.com/Herbertofury/JetSetCraft/actions/runs/43732615688) is now independently verified failed, superseding the pending status recorded below. The implementation pass reports `FAILED_PATH` and zero movement in the controlled-route test. Current draft/unmerged head is `a34c8567ef6e9f3368374f2f1bb206c053b84129`; diagnostic continuation is active, with no movement or playable-event acceptance claimed. Preserve failed-run evidence and do not duplicate that pass.
+
 ## JetSetCraft: latest verified checkpoint, 2026-11-15
 
 This checkpoint supersedes older pending-CI wording below without removing failed evidence. None of these pull requests is merged or a playable-event delivery.
