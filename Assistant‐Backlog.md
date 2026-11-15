@@ -9,6 +9,13 @@ Noxviola is now the custom browser project. This single page preserves the assis
 - Noxviola [PR #4](https://github.com/Herbertofury/Noxviola/pull/4) remains a held draft. Its unapproved reconciliation payload is not imported or repackaged here.
 - This is a lossless consolidation of the six published source documents listed below, not an exhaustive audit of every conversation, attachment, other wiki page or pending branch. Dated sections retain their historical meaning. Newer verified status takes precedence without turning old failures into achievements.
 
+
+## Noxviola browser: personal vault
+
+- [ ] Build the requested custom browser with Feature Foundry/Athena-inspired theming and a native personal vault, using Karakeep as a capability reference rather than a claimed integrated dependency. Save and organize favorite sites, images, media, creators, characters and source links.
+- [ ] Keep personal collections private by default; distinguish catalog metadata from downloaded media and respect source access, attribution and reuse rights. Do not publish actual private favorites, account data or browsing history in this public backlog.
+- [ ] Verify capture, search/filtering, organization, edit/remove, export/import and durable save/reopen/recovery on the delivered browser. A scaffold, screenshot or checklist is not vault acceptance.
+
 ## Source inventory
 
 - [TODO.md](https://github.com/Herbertofury/Noxviola/blob/main/TODO.md), source blob `bae8cd18834a06ce6db759973848584f915cf2bb`.
