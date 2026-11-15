@@ -19,6 +19,10 @@ Noxviola is now the custom browser project. This single page preserves the assis
 - [ ] Provide named, quickly switchable browser profiles and side-by-side Firefox-container-style identities, including separate personal and Noxviola creator contexts. These must be real account/session/site-storage isolation boundaries, not merely colored tabs or labels.
 - [ ] Verify concurrent same-site accounts remain isolated across cookies, authentication/session state and site storage; switching profiles must not leak one identity into another. Test restart persistence, explicit identity selection, isolation failures and recovery. Keep credentials, actual account identifiers and private browsing data out of public documentation.
 
+- [ ] Make account organization and password management a prime browser feature: organize many site accounts, associate each with its intended profile/container, and switch identities quickly without cross-account leakage.
+- [ ] Evaluate maintained, vetted password-manager and operating-system credential-store integrations before inventing credential storage. No plaintext passwords, secrets in logs/exports, or private credential exposure. Require explicit authorization for persistent credential grants and storage.
+- [ ] Complete a security review and real tests of unlock/lock, account selection, origin-bound filling, profile/container association, restart/recovery, export boundaries and failure behavior before claiming password-management acceptance. Review the user-supplied attachment before adopting any attachment-specific design; its contents are not yet established here.
+
 ## Source inventory
 
 - [TODO.md](https://github.com/Herbertofury/Noxviola/blob/main/TODO.md), source blob `bae8cd18834a06ce6db759973848584f915cf2bb`.
