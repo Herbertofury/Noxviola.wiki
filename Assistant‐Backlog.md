@@ -16,6 +16,9 @@ Noxviola is now the custom browser project. This single page preserves the assis
 - [ ] Keep personal collections private by default; distinguish catalog metadata from downloaded media and respect source access, attribution and reuse rights. Do not publish actual private favorites, account data or browsing history in this public backlog.
 - [ ] Verify capture, search/filtering, organization, edit/remove, export/import and durable save/reopen/recovery on the delivered browser. A scaffold, screenshot or checklist is not vault acceptance.
 
+- [ ] Provide named, quickly switchable browser profiles and side-by-side Firefox-container-style identities, including separate personal and Noxviola creator contexts. These must be real account/session/site-storage isolation boundaries, not merely colored tabs or labels.
+- [ ] Verify concurrent same-site accounts remain isolated across cookies, authentication/session state and site storage; switching profiles must not leak one identity into another. Test restart persistence, explicit identity selection, isolation failures and recovery. Keep credentials, actual account identifiers and private browsing data out of public documentation.
+
 ## Source inventory
 
 - [TODO.md](https://github.com/Herbertofury/Noxviola/blob/main/TODO.md), source blob `bae8cd18834a06ce6db759973848584f915cf2bb`.
