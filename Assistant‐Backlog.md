@@ -23,6 +23,12 @@ Noxviola is now the custom browser project. This single page preserves the assis
 - [ ] Evaluate maintained, vetted password-manager and operating-system credential-store integrations before inventing credential storage. No plaintext passwords, secrets in logs/exports, or private credential exposure. Require explicit authorization for persistent credential grants and storage.
 - [ ] Complete a security review and real tests of unlock/lock, account selection, origin-bound filling, profile/container association, restart/recovery, export boundaries and failure behavior before claiming password-management acceptance. Review the user-supplied attachment before adopting any attachment-specific design; its contents are not yet established here.
 
+## Modhunter: historical exact-target acceptance
+
+- [ ] Owner request verified from November 13, 2026: prepare Modhunter for Mod Organizer 2 **v2.5.3b12 with Skyrim Special Edition**, and include useful GameSync update-checking techniques/tools. This is the historical requested test target, not evidence of the currently installed version. Verify the actual installed MO2/game/runtime and selected disposable test profile before testing; do not alter an active pass or personal load order.
+- [ ] Reconcile the existing [GameSync update-techniques coverage](https://github.com/Herbertofury/Modhunter/blob/main/wiki/GameSync-Update-Techniques.md) and current Modhunter evidence before implementing replacements. Distinguish source detection, exact-file availability, checking, approved download, installation and recovery. Informational startup checks do not authorize automatic mutation.
+- [ ] Close the exact-beta native acceptance gap with evidence. The earlier release conversation explicitly reported tests on MO2 2.5.2 plus separate Qt compatibility, not execution of the owner's beta-12 setup. A subsequent 0.11.0 release was reported in a continuation conversation; verify its current source/release evidence rather than treating old 0.10.x gaps or a chat completion statement as the current result.
+
 ## Source inventory
 
 - [TODO.md](https://github.com/Herbertofury/Noxviola/blob/main/TODO.md), source blob `bae8cd18834a06ce6db759973848584f915cf2bb`.
