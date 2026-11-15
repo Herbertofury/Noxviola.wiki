@@ -29,6 +29,14 @@ Noxviola is now the custom browser project. This single page preserves the assis
 - [ ] Reconcile the existing [GameSync update-techniques coverage](https://github.com/Herbertofury/Modhunter/blob/main/wiki/GameSync-Update-Techniques.md) and current Modhunter evidence before implementing replacements. Distinguish source detection, exact-file availability, checking, approved download, installation and recovery. Informational startup checks do not authorize automatic mutation.
 - [ ] Close the exact-beta native acceptance gap with evidence. The earlier release conversation explicitly reported tests on MO2 2.5.2 plus separate Qt compatibility, not execution of the owner's beta-12 setup. A subsequent 0.11.0 release was reported in a continuation conversation; verify its current source/release evidence rather than treating old 0.10.x gaps or a chat completion statement as the current result.
 
+## Noxviola browser: Electron versus WebView2 evaluation
+
+- [ ] Compare the current Electron candidate against a bounded Windows WebView2 multi-profile candidate using the same workloads, websites and concurrent account count. Official starting reference: [Microsoft WebView2 multiple-profile support](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/multi-profile-support). This is an evaluation lead, not a proven replacement or performance claim.
+- [ ] Verify simultaneous same-site accounts, cookie/session/site-storage separation, cross-profile leakage, switching, persistence across restart, and failure/recovery behavior with non-sensitive test accounts. Document limitations and retain failed evidence; no exported credentials or security-setting changes.
+- [ ] Measure full installed footprint including bundled assets, profile data and shared runtime dependencies (report both incremental and total attributable runtime costs), cold/warm startup and memory under equal workload. Record versions, hardware, sample counts and raw evidence; do not compare installer size alone.
+- [ ] Evaluate supported extension compatibility and vetted password-manager/OS credential integration, including origin-bound filling and profile/account association, without creating new grants or handling secrets beyond separately authorized scope.
+- [ ] Recommend an engine only after correctness, security, functional parity and measured resource results are reconciled. No superiority claim before measurement; source/build tests do not establish native isolation or usability acceptance.
+
 ## Source inventory
 
 - [TODO.md](https://github.com/Herbertofury/Noxviola/blob/main/TODO.md), source blob `bae8cd18834a06ce6db759973848584f915cf2bb`.
