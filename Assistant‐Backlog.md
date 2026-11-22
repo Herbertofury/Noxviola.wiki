@@ -35,6 +35,14 @@ This checkpoint adds verified changes without replacing earlier evidence or clos
 - **ModHunter:** [Archive exclusion choices stay scoped to the reviewed mod](https://github.com/Herbertofury/Modhunter/pull/67) and [expired Inspector recommendations are suppressed](https://github.com/Herbertofury/Modhunter/pull/68). Hosted Windows/MO2 checks passed. No replacement installer or owner-profile acceptance.
 - **External CAS:** [Exact Wardrobe LRLE texture decoding](https://github.com/Herbertofury/External-CAS/pull/19) is merged after Windows tests and build. Real-game acceptance remains open.
 
+## Verified project checkpoints, 2026-11-22 16:50 UTC
+
+- **External CAS:** [Separate Wardrobe and Whole-Sim source receipts](https://github.com/Herbertofury/External-CAS/pull/21), [centered Wardrobe rotation](https://github.com/Herbertofury/External-CAS/pull/22), and [saved-view restore](https://github.com/Herbertofury/External-CAS/pull/23) are merged. Windows source tests and builds passed. Actual rendered and in-game acceptance remain open.
+- **Modding-Knowledge:** [Portable database schema validation](https://github.com/Herbertofury/Modding-Knowledge/pull/28) and [runtime-specific health lookup isolation](https://github.com/Herbertofury/Modding-Knowledge/pull/29) are merged after Linux and Windows checks. These do not change catalog data or integrate a manager.
+- **Enderloom:** [Portable launcher retry guard](https://github.com/Herbertofury/Enderloom/commit/592571b5b003f631c5ae5a9514037f5dfc4dd1fe) is on a review branch, not merged. Three Linux subprocess regressions passed; Windows and native launcher acceptance remain open.
+- **ModHunter:** [Watchtower status search](https://github.com/Herbertofury/Modhunter/pull/70) passed its Chromium regression but remains unmerged. The required dashboard benchmark did not run because checkout did not include its pinned baseline. No installer change.
+- **Athena:** The cinematic bundle rebuilt byte-for-byte from retained Feature Foundry source. This qualifies one build path only. Preserve the originals; portable history restore and native migration acceptance remain open.
+
 ## Athena and ModHunter: verified continuation, 2026-11-17
 
 This scoped update preserves all earlier history and holds. Local qualification, hosted CI, publication and usable release are separate gates.
