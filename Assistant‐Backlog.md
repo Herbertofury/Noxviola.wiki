@@ -18,6 +18,13 @@ These checkpoints update routing without closing broader milestones or replacing
 - **Modding-Knowledge:** [predicate filtering before pagination](https://github.com/Herbertofury/Modding-Knowledge/pull/20), [separate Oblivion-family LOOT relationship roles](https://github.com/Herbertofury/Modding-Knowledge/pull/21), and [the shared Rust reader](https://github.com/Herbertofury/Modding-Knowledge/pull/22) are merged. The reader retained all 4,745 existing CLI results. Requirements, conflicts and load-after are distinct; conditions are not evaluated. Manager adoption and additional sources are next.
 - **ModHunter:** [Nexus exact-file provenance](https://github.com/Herbertofury/Modhunter/pull/55) and [a stale-aware Nexus Bugs badge](https://github.com/Herbertofury/Modhunter/pull/59) are merged, not a new release. Owner-profile performance and broader provider coverage remain separate acceptance work.
 
+## Verified continuation, 2026-11-22 morning
+
+- **Athena:** [Saved-revision search](https://github.com/Herbertofury/Athena/pull/276), [exact Lab response generations](https://github.com/Herbertofury/Athena/pull/327), and [Foundry read-only session previews](https://github.com/Herbertofury/Athena/pull/328) are merged. Session previews do not write to the native backup and are not original-data recovery.
+- **Engineering Atlas preservation:** [The historical Pages recovery map](https://github.com/Herbertofury/Athena/pull/329) covers the nine GitHub targets in the retained archive: four exact reader links and five exact bundle restores. The original archive is unchanged. A separate 19-link review, provider playback, native cutover and source-retirement gates remain open.
+- **Modding-Knowledge:** [Catalog-wide Oblivion LOOT role queries](https://github.com/Herbertofury/Modding-Knowledge/pull/23) and [offline Nexus response fixtures](https://github.com/Herbertofury/Modding-Knowledge/pull/24) are merged. The fixtures establish input shape, not live Nexus collection or installation eligibility. Manager adoption remains open.
+- **ModHunter:** [Malformed evidence no longer hides valid update notices](https://github.com/Herbertofury/Modhunter/pull/61). This was verified with Windows WebView2 and MO2 smoke checks; there is no new public release or owner-profile acceptance implied.
+
 ## Athena and ModHunter: verified continuation, 2026-11-17
 
 This scoped update preserves all earlier history and holds. Local qualification, hosted CI, publication and usable release are separate gates.
