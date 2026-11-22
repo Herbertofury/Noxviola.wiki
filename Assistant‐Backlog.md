@@ -10,6 +10,14 @@ Noxviola is now the custom browser project. This single page preserves the assis
 - This is a lossless consolidation of the six published source documents listed below, not an exhaustive audit of every conversation, attachment, other wiki page or pending branch. Dated sections retain their historical meaning. Newer verified status takes precedence without turning old failures into achievements.
 
 
+## Current verified checkpoints, 2026-11-22
+
+These checkpoints update routing without closing broader milestones or replacing the dated record below.
+
+- **Athena:** [Projects paging and whole-collection search](https://github.com/Herbertofury/Athena/pull/314), [searchable research source guides](https://github.com/Herbertofury/Athena/pull/317), and [local storage report comparison](https://github.com/Herbertofury/Athena/pull/318) are merged. Preserve the migration sources; integration, private-data acceptance and source-retirement checks remain open.
+- **Modding-Knowledge:** [predicate filtering before pagination](https://github.com/Herbertofury/Modding-Knowledge/pull/20), [separate Oblivion-family LOOT relationship roles](https://github.com/Herbertofury/Modding-Knowledge/pull/21), and [the shared Rust reader](https://github.com/Herbertofury/Modding-Knowledge/pull/22) are merged. The reader retained all 4,745 existing CLI results. Requirements, conflicts and load-after are distinct; conditions are not evaluated. Manager adoption and additional sources are next.
+- **ModHunter:** [Nexus exact-file provenance](https://github.com/Herbertofury/Modhunter/pull/55) and [a stale-aware Nexus Bugs badge](https://github.com/Herbertofury/Modhunter/pull/59) are merged, not a new release. Owner-profile performance and broader provider coverage remain separate acceptance work.
+
 ## Athena and ModHunter: verified continuation, 2026-11-17
 
 This scoped update preserves all earlier history and holds. Local qualification, hosted CI, publication and usable release are separate gates.
