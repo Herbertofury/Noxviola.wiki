@@ -10,6 +10,11 @@ Noxviola is now the custom browser project. This single page preserves the assis
 - This is a lossless consolidation of the six published source documents listed below, not an exhaustive audit of every conversation, attachment, other wiki page or pending branch. Dated sections retain their historical meaning. Newer verified status takes precedence without turning old failures into achievements.
 
 
+## ModHunter test prerelease, 2026-11-22
+
+- [v0.12.2-test.1](https://github.com/Herbertofury/Modhunter/releases/tag/v0.12.2-test.1) is published for testing at [commit `96cd8bca041c1e62789838aa0af36e32ab6ce114`](https://github.com/Herbertofury/Modhunter/commit/96cd8bca041c1e62789838aa0af36e32ab6ce114). The [exact build](https://github.com/Herbertofury/Modhunter/actions/runs/45076347615) passed Windows, stock MO2, and visual checks; all six published assets were hash-verified.
+- [v0.12.1](https://github.com/Herbertofury/Modhunter/releases/tag/v0.12.1) remains the stable release. Hitching on an existing personal MO2 profile has not been verified, and broader MO2 and provider support remain open. Earlier dated entries remain historical.
+
 ## Current verified checkpoints, 2026-11-22
 
 These checkpoints update routing without closing broader milestones or replacing the dated record below.
