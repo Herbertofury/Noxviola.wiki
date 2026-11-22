@@ -25,6 +25,16 @@ These checkpoints update routing without closing broader milestones or replacing
 - **Modding-Knowledge:** [Catalog-wide Oblivion LOOT role queries](https://github.com/Herbertofury/Modding-Knowledge/pull/23) and [offline Nexus response fixtures](https://github.com/Herbertofury/Modding-Knowledge/pull/24) are merged. The fixtures establish input shape, not live Nexus collection or installation eligibility. Manager adoption remains open.
 - **ModHunter:** [Malformed evidence no longer hides valid update notices](https://github.com/Herbertofury/Modhunter/pull/61). This was verified with Windows WebView2 and MO2 smoke checks; there is no new public release or owner-profile acceptance implied.
 
+## Verified project checkpoints, 2026-11-22 late morning
+
+This checkpoint adds verified changes without replacing earlier evidence or closing broader milestones.
+
+- **Athena:** [Saved Lab results open their exact Learning History record](https://github.com/Herbertofury/Athena/pull/337) on `main`. The last verified Pages deployment is [#336](https://github.com/Herbertofury/Athena/pull/336); #337 stopped before deployment. [Stale-tab data preservation](https://github.com/Herbertofury/Athena/pull/340) passed Chromium and native checks but is still a draft.
+- **Engineering Atlas:** [One archived Wikimedia Commons source page is verified](https://github.com/Herbertofury/Athena/pull/338) in a draft. That is not the original hosted wiki revision or proof Atlas can retire. Preserve migration sources.
+- **Modding-Knowledge:** [Full snapshot verification beyond 1,000 records per mod](https://github.com/Herbertofury/Modding-Knowledge/pull/25) and [offline exact-file relationship review](https://github.com/Herbertofury/Modding-Knowledge/pull/26) are merged. The reviewer does not grant rights, import records, or confirm compatibility. Manager adoption remains open.
+- **ModHunter:** [Archive exclusion choices stay scoped to the reviewed mod](https://github.com/Herbertofury/Modhunter/pull/67) and [expired Inspector recommendations are suppressed](https://github.com/Herbertofury/Modhunter/pull/68). Hosted Windows/MO2 checks passed. No replacement installer or owner-profile acceptance.
+- **External CAS:** [Exact Wardrobe LRLE texture decoding](https://github.com/Herbertofury/External-CAS/pull/19) is merged after Windows tests and build. Real-game acceptance remains open.
+
 ## Athena and ModHunter: verified continuation, 2026-11-17
 
 This scoped update preserves all earlier history and holds. Local qualification, hosted CI, publication and usable release are separate gates.
