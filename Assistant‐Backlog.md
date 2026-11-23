@@ -10,6 +10,12 @@ Noxviola is now the custom browser project. This single page preserves the assis
 - This is a lossless consolidation of the six published source documents listed below, not an exhaustive audit of every conversation, attachment, other wiki page or pending branch. Dated sections retain their historical meaning. Newer verified status takes precedence without turning old failures into achievements.
 
 
+## ModHunter performance preview, 2026-11-23
+
+- [ModHunter 0.12.4 Test 2](https://github.com/Herbertofury/Modhunter/releases/tag/v0.12.4-test.2) is the current performance prerelease. Stock MO2 2.5.2 install and restore passed. This supersedes earlier preview recommendations below; the stable release is unchanged.
+- Windows stock MO2 startup verified full catalog order and activation with [2,000](https://github.com/Herbertofury/Modhunter/actions/runs/45160657935) and [11,207 generated mods](https://github.com/Herbertofury/Modhunter/actions/runs/45161389921). The large run took 7.29 seconds from UI-ready and published on its second attempt. A [separate trace](https://github.com/Herbertofury/Modhunter/actions/runs/45163530305) succeeded on its first attempt and did not identify the earlier retry. These are not existing-profile results.
+- The next performance candidate remains unreleased because the full Gallery open missed its 5-second limit. [Draft #73](https://github.com/Herbertofury/Modhunter/pull/73) separately adds an on-demand Base Object Swapper declaration preview, with [Windows, MO2 and visual checks](https://github.com/Herbertofury/Modhunter/actions/runs/45173676147) passed. It is not part of the current release.
+
 ## Verified project checkpoints, 2026-11-23
 
 - **Modding-Knowledge:** The [Mod Health status guard](https://github.com/Herbertofury/Modding-Knowledge/pull/32) and [scoped Fallout 4 LOOT relationship browser](https://github.com/Herbertofury/Modding-Knowledge/pull/33) merged after Windows and Linux checks.
