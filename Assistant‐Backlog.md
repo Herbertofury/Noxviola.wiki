@@ -10,6 +10,13 @@ Noxviola is now the custom browser project. This single page preserves the assis
 - This is a lossless consolidation of the six published source documents listed below, not an exhaustive audit of every conversation, attachment, other wiki page or pending branch. Dated sections retain their historical meaning. Newer verified status takes precedence without turning old failures into achievements.
 
 
+## Verified project checkpoints, 2026-11-23
+
+- **Modding-Knowledge:** The [Mod Health status guard](https://github.com/Herbertofury/Modding-Knowledge/pull/32) and [scoped Fallout 4 LOOT relationship browser](https://github.com/Herbertofury/Modding-Knowledge/pull/33) merged after Windows and Linux checks.
+- **External CAS:** [Catalog storage guard #25](https://github.com/Herbertofury/External-CAS/pull/25), [chosen storage #26](https://github.com/Herbertofury/External-CAS/pull/26), [portable mode #27](https://github.com/Herbertofury/External-CAS/pull/27), and [portable draft recovery #28](https://github.com/Herbertofury/External-CAS/pull/28) merged after Windows tests. Portable recovery after a folder move applies only to newly saved snapshots; legacy recovery is manual. No release.
+- **Athena:** [#346](https://github.com/Herbertofury/Athena/pull/346), [#347](https://github.com/Herbertofury/Athena/pull/347), [#348](https://github.com/Herbertofury/Athena/pull/348), [#349](https://github.com/Herbertofury/Athena/pull/349), [#350](https://github.com/Herbertofury/Athena/pull/350), and [#351](https://github.com/Herbertofury/Athena/pull/351) were individually validated and remain drafts. None is merged or deployed; no retirement.
+- **Enderloom:** The [selected Electron executable fix #81](https://github.com/Herbertofury/Enderloom/pull/81) remains a draft, verified in Linux Electron. No Windows package verified.
+
 ## ModHunter test prerelease, 2026-11-22
 
 - [v0.12.2-test.1](https://github.com/Herbertofury/Modhunter/releases/tag/v0.12.2-test.1) is published for testing at [commit `96cd8bca041c1e62789838aa0af36e32ab6ce114`](https://github.com/Herbertofury/Modhunter/commit/96cd8bca041c1e62789838aa0af36e32ab6ce114). The [exact build](https://github.com/Herbertofury/Modhunter/actions/runs/45076347615) passed Windows, stock MO2, and visual checks; all six published assets were hash-verified.
