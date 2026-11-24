@@ -10,6 +10,15 @@ Noxviola is now the custom browser project. This single page preserves the assis
 - This is a lossless consolidation of the six published source documents listed below, not an exhaustive audit of every conversation, attachment, other wiki page or pending branch. Dated sections retain their historical meaning. Newer verified status takes precedence without turning old failures into achievements.
 
 
+## Verified project checkpoints, 2026-11-24
+
+These results supersede older preview recommendations without closing the broader milestones or changing any hold.
+
+- **ModHunter:** [0.12.5 Test 9](https://github.com/Herbertofury/Modhunter/releases/tag/v0.12.5-test.9) is the current prerelease. Reveal in MO2 rejects stale catalog requests and no longer paints late replies over a newer selection. [Windows WebView2 and stock MO2 2.5.2 checks](https://github.com/Herbertofury/Modhunter/actions/runs/45447207140) passed, and all six published asset hashes match. Stable v0.12.1 is unchanged; existing-profile responsiveness remains open.
+- **Athena:** [Native preview #360](https://github.com/Herbertofury/Athena/pull/360) adds offline read-only Continuity backup review and restores Foundry's scoped save shortcut. The [portable candidates](https://github.com/Herbertofury/Athena/actions/runs/45447511371#artifacts) passed real extracted browser checks on both Windows and Linux. This is an unsigned draft preview, not a deployment, migration or retirement verdict.
+- **Modding-Knowledge:** [Skyrim distributor relationships #43](https://github.com/Herbertofury/Modding-Knowledge/pull/43) merged after matching Windows and Linux SQLite checks. The source distinguishes original assets from compatibility ports and optional MergeMapper support from requirements. The tracked snapshot refresh and manager adoption are separate.
+- **Enderloom:** [Windows source self-test #83](https://github.com/Herbertofury/Enderloom/actions/runs/45446714937) verified the actual integrated Electron app and Rust service. The [ordinary launcher fix #84](https://github.com/Herbertofury/Enderloom/pull/84) remains a draft under cold/warm startup verification. No Windows installer or portable-data claim.
+
 ## ModHunter performance preview, 2026-11-23
 
 - [ModHunter 0.12.4 Test 2](https://github.com/Herbertofury/Modhunter/releases/tag/v0.12.4-test.2) is the current performance prerelease. Stock MO2 2.5.2 install and restore passed. This supersedes earlier preview recommendations below; the stable release is unchanged.
