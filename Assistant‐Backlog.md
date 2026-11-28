@@ -738,3 +738,14 @@ New requested work is tracked in [Athena #269](https://github.com/Herbertofury/A
 - [ ] Study [Minecraft title creation](https://x.com/ewanhowell5195/status/2122086407422251061), [agent guidance and its attachments](https://x.com/0x_kaize/status/2121997657858281657), [Kiri as a Docker-workflow candidate](https://x.com/GithubProjects/status/2121976520197746784), and [token efficiency](https://x.com/fleyta88/status/2122033411531399501) plus the requested caveman repository. Track external-reference-only material separately from licensed imports; verify successful exports, representative workload compatibility, and total tokens/cost/quality rather than copying headline claims.
 
 Acceptance remains actual usable capabilities with source evidence, independent checks and runtime tests, not a catalog entry or screenshot. Existing Athena integration priorities, source-preservation gates and denied writes remain unchanged. No source repository is declared safe to delete.
+
+
+## Additional verified project checkpoints, 2026-11-28
+
+- **Athena native recovery:** [Constellation staged import and conflict handling #518–#522](https://github.com/Herbertofury/Athena/pull/522) and [Foundry catalog preservation and offline review #523–#526](https://github.com/Herbertofury/Athena/pull/526) are merged. These preserve and inspect the original catalog structure with pinned bytes; they do not activate legacy assets or establish owner-data cutover.
+- **Athena source preservation:** [Feature Foundry history replay #527](https://github.com/Herbertofury/Athena/pull/527) and [Engineering Atlas backup replay #528](https://github.com/Herbertofury/Athena/pull/528) are merged. Atlas checks the exact restored ref set; Foundry checks original history and checksummed artifacts. No historical installer was executed. Native acceptance and retirement remain open.
+- **INTA Mobile:** [Desktop review of Mobile drafts #62](https://github.com/Herbertofury/INTA/pull/62) is merged as read-only review. No remote dispatch or execution is inferred.
+- **INTA product surfaces:** [Brand assets and original icon kit #67](https://github.com/Herbertofury/INTA/pull/67) passed Hub, Windows and Android checks. The [brand kit](https://github.com/Herbertofury/INTA/tree/main/assets/inta-brand) retains the original ZIP and has a one-command refresh. Application is transparent and standard; Heritage is reserved for dedicated front and splash art. Existing distributed packages are unchanged.
+- **INTA Site:** [CLI evidence #65](https://github.com/Herbertofury/INTA/pull/65) labels candidate and partial capabilities without claiming all tools are controllable. [Technician Home #68](https://github.com/Herbertofury/INTA/pull/68) merged with direct category links, all 29 repair scenarios, and mobile section jumps that retain an open repair row. The full tool library remains intact.
+
+All existing holds and source-custody protections remain in place.
