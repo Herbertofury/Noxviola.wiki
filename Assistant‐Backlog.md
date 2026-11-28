@@ -10,6 +10,12 @@ Noxviola is now the custom browser project. This single page preserves the assis
 - This is a lossless consolidation of the six published source documents listed below, not an exhaustive audit of every conversation, attachment, other wiki page or pending branch. Dated sections retain their historical meaning. Newer verified status takes precedence without turning old failures into achievements.
 
 
+## Verified project checkpoints, 2026-11-28
+
+- **Athena:** [Native migration readiness #512](https://github.com/Herbertofury/Athena/pull/512), [artifact backup and restore #515](https://github.com/Herbertofury/Athena/pull/515), [native Constellation export review #516](https://github.com/Herbertofury/Athena/pull/516) and [local receipt comparison #517](https://github.com/Herbertofury/Athena/pull/517) are merged after scoped Windows and Linux acceptance. Backup and review are not full native migration. Preserve all sources; no retirement is certified.
+- **INTA Mobile:** [Reviewed offline draft export #60](https://github.com/Herbertofury/INTA/pull/60) is merged after Android 16 acceptance. Export contains the ordered draft only; it does not approve, dispatch or run the work. Paired-device execution remains a separate milestone.
+- **INTA:** [Startup inventory #52](https://github.com/Herbertofury/INTA/pull/52), [rclone local checksum #53](https://github.com/Herbertofury/INTA/pull/53), [ordered local reconnect proof #55](https://github.com/Herbertofury/INTA/pull/55) and [Windows storage allocation #56](https://github.com/Herbertofury/INTA/pull/56) are merged with Windows acceptance. The [CLI operability pillar #37](https://github.com/Herbertofury/INTA/pull/37) still requires testing each applicable operation; a checksum adapter is not full vendor CLI support. Desktop, Mobile, Rescue and Site are separate product surfaces.
+
 ## Verified project checkpoints, 2026-11-24
 
 These results supersede older preview recommendations without closing the broader milestones or changing any hold.
